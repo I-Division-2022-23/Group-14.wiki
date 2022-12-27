@@ -1,5 +1,5 @@
-# Introduction to our team
-# We are Team I-14 We are working on project "SMART ASSISTANT"
+# Introduction to our Team
+## We are Team I-14 We are working on project "SMART ASSISTANT"
 |Name|Branch|Hobbies|Address|Profile Photo|
 |----|------|-------|-------|----------------|
 |Afifa Shaikh|CS(AI)|Listening music, Reading fiction|Annapurnawadi, Belgaum|![IMG_20221212_211355_982](https://user-images.githubusercontent.com/120098151/207211980-0123aa9b-0731-428f-b9dd-ef99589cc170.jpg)<img width="200">|
