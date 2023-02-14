@@ -5,16 +5,18 @@
 
 
 ## Afifa Shaikh
-### Problem:<img src="https://user-images.githubusercontent.com/120098151/218250694-5527a29c-d6ad-46f5-b699-b41094c984b0.jpeg" Width="400">
-### Solution:<img src="https://user-images.githubusercontent.com/120098151/218250744-d8fd809b-eb65-4caa-9369-80d86c1ccf19.jpeg" Length="400">
+### Problem:
+<img src="https://user-images.githubusercontent.com/120098151/218250694-5527a29c-d6ad-46f5-b699-b41094c984b0.jpeg" Width="400">
+### Solution:
+<img src="https://user-images.githubusercontent.com/120098151/218250744-d8fd809b-eb65-4caa-9369-80d86c1ccf19.jpeg" Width="400">
 
 
 ## Bhagyashree Biradar
-### Problem:<img src="https://user-images.githubusercontent.com/120098151/218250720-f54eb3fd-aaf0-4844-82fa-ce5c16ae1337.jpeg" Length="400">
-### Solution:<img src="https://user-images.githubusercontent.com/120098151/218250750-95dd588c-ad91-4bd6-bc7e-57397a1ac7e9.jpeg" Length="400">
+### Problem:<img src="https://user-images.githubusercontent.com/120098151/218250720-f54eb3fd-aaf0-4844-82fa-ce5c16ae1337.jpeg" Width="400">
+### Solution:<img src="https://user-images.githubusercontent.com/120098151/218250750-95dd588c-ad91-4bd6-bc7e-57397a1ac7e9.jpeg" Width="400">
 
 ## Sustainability Assignment
 
-|consumables|L(mm)|W(mm)|T/D(mm)|Weight (kg)|Volume(m^3)|Qty|Totalweight(kg)|Totalvolume(m^3)|Unit embodied energy (mj/kg)|Unit embodied energy (mj/m^3)|Total embodied energy (mj)|
-|----------|-----|-----|-------|----------|-----------|---|---------------|----------------|---------------------------|---------------------------|-------------------------|
+|Consumables|L(mm)|W(mm)|T/D(mm)|Weight (kg)|Volume(m^3)|Qty|Totalweight(kg)|Totalvolume(m^3)|Unit embodied energy (mj/kg)|Unit embodied energy (mj/m^3)|Total embodied energy (mj)|
+|-----------|-----|-----|-------|-----------|-----------|---|---------------|----------------|----------------------------|------------------------------|--------------------------|
 
