@@ -1,6 +1,6 @@
 ## Meghraj Patil
 ### Problem:
-<img src="https://user-images.githubusercontent.com/120098151/218250648-5ed43ff3-93b0-4389-9705-7a25d805e3a8.jpeg" Length="400">
+<img src="https://user-images.githubusercontent.com/120098151/218250648-5ed43ff3-93b0-4389-9705-7a25d805e3a8.jpeg" Width="400">
 ### Solution:
 
 
@@ -12,8 +12,10 @@
 
 
 ## Bhagyashree Biradar
-### Problem:<img src="https://user-images.githubusercontent.com/120098151/218250720-f54eb3fd-aaf0-4844-82fa-ce5c16ae1337.jpeg" Width="400">
-### Solution:<img src="https://user-images.githubusercontent.com/120098151/218250750-95dd588c-ad91-4bd6-bc7e-57397a1ac7e9.jpeg" Width="400">
+### Problem:
+<img src="https://user-images.githubusercontent.com/120098151/218250720-f54eb3fd-aaf0-4844-82fa-ce5c16ae1337.jpeg" Width="400">
+### Solution:
+<img src="https://user-images.githubusercontent.com/120098151/218250750-95dd588c-ad91-4bd6-bc7e-57397a1ac7e9.jpeg" Width="400">
 
 ## Sustainability Assignment
 
