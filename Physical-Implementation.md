@@ -7,6 +7,6 @@
 ![WhatsApp Image 2023-02-14 at 7 14 11 PM](https://user-images.githubusercontent.com/120098151/219342865-559a5652-ea29-47c3-a8ef-0c7f799fb281.jpeg)
 
 https://user-images.githubusercontent.com/120098151/219342894-921c7bb7-dbf3-40c3-951f-515c84c22917.mp4
-![IMG_20230216_154144](https://user-images.githubusercontent.com/120098496/219538016-d86077bf-2d62-4efe-ad99-9d955227fc41.jpg)
+
 
 
