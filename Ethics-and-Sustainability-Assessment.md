@@ -24,4 +24,4 @@
 
 |Consumables|L(mm)|W(mm)|T/D(mm)|Weight (kg)|Volume(m^3)|Qty|Totalweight(kg)|Totalvolume(m^3)|Unit embodied energy (mj/kg)|Unit embodied energy (mj/m^3)|Total embodied energy (mj)|
 |-----------|-----|-----|-------|-----------|-----------|---|---------------|----------------|----------------------------|------------------------------|--------------------------|
-
+|acrylic sheet|0.18|0.25|0.004||
