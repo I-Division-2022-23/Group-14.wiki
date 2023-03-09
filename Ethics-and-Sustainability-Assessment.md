@@ -24,4 +24,5 @@
 
 |Consumables|L(mm)|W(mm)|T/D(mm)|Weight (kg)|Volume(m^3)|Qty|Totalweight(kg)|Totalvolume(m^3)|Unit embodied energy (mj/kg)|Unit embodied energy (mj/m^3)|Total embodied energy (mj)|
 |-----------|-----|-----|-------|-----------|-----------|---|---------------|----------------|----------------------------|------------------------------|--------------------------|
-|nuts and bolts|-|-|-|0.5kg|-|153-|-|76.5|
+|nuts and bolts|-|-|-|0.5kg|-|38|-|153|-|153|
+|Base (acrylic sheet) |0.18|0.25|0.4|-|0.0180|1|0.0180|230|-|4.14|
